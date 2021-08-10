@@ -1,13 +1,14 @@
 # Sprint #2
-## Tuesday, 8/10 -- Sunday, 8/15
-
-***
+## Tuesday, 8/10 - Sunday, 8/15
 
 ## Carlo
-- Requirement
+- Create Product Catalog page
+- Migrate Home/Navigation page
 
 ## Blake
-- Requirement
+- Create Customer Portal
+- Migrate Price Book page
 
 ## Jacob
-- Requirement
+- Create Appointment page
+- Migrate Dealership page
