@@ -8,4 +8,4 @@ Create functionality for Product Catalogue -- create a Test for apex classes use
 Get Experience Site running, and make sure it can seamlessly transition between components. Write some testing for certain Apex classes.
 
 # On Tuesday
-- Create and practice presentation
+Create and practice presentation
