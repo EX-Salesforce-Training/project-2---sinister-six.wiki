@@ -22,6 +22,7 @@ Carlo:
 
 Blake:
  * change that candidate field on the job app form to only the current candidate
+ * change layout of career page
    * based on current user?
  * styling
  * clean up the data tables styling
