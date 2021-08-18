@@ -11,7 +11,15 @@ Jacob:
       they want to submit a job app. 
 
 Carlo: 
-  * Redo Home page. Make it more of a home feel and customer service friendly.
-  * Make sure Date/time fields appear on git
+  * Redo Homepage 
+    * Leverage new styling to make it feel more Tesla-like
+    * Fundamental restructure -- make it more modern
+    * Remove "Create Opportunity" component, place it elsewhere. Possibly make it its own thing?
+ * Polish Product Catalogue
+    * Add padding between components
+    * Leverage new styling, emphasize images more
+    * Seriously. Change up that styling.
+
+
 
 Blake:
