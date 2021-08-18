@@ -20,6 +20,11 @@ Carlo:
     * Leverage new styling, emphasize images more
     * Seriously. Change up that styling.
 
-
-
 Blake:
+ * change that candidate field on the job app form to only the current candidate
+   * based on current user?
+ * styling
+ * clean up the data tables styling
+   * adjust sort
+   * change info placement in the table
+ * Do more tests for security
